@@ -1,0 +1,29 @@
+# Secrets — never commit. Copy .env.example to .env / set env vars instead.
+.env
+config.py
+llm_output/config.py
+
+# Patient-level data (Flaredown CC BY-NC-SA 4.0 — obtain from Kaggle, see data/README.md)
+raw_data/
+cleaned_data/
+reports/
+llm_dataset/
+random_forest_dataset/**/*.csv
+rag_*_database*.json
+rag_*_embedded*.json
+*.pkl
+
+# Generated per-patient predictions (contain row-level data + LLM reasoning;
+# aggregate metrics are committed under results/ instead)
+predictions.csv
+
+# Python / notebooks / IDEs / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

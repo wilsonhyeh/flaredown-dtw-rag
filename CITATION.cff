@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Forecasting Mental Health Symptom Trajectories: code and aggregate results (DTW-RAG for Flaredown depression/anxiety forecasting)"
+message: "If you use this software, please cite the article and this repository."
+authors:
+  - family-names: Yeh
+    given-names: Wilson Hua Chen
+    affiliation: "UCLA David Geffen School of Medicine (DGSOM)"
+  - family-names: Reyes
+    given-names: Andrew
+    affiliation: "Northeast Ohio Medical University"
+  - family-names: Wang
+    given-names: Geena
+    affiliation: "Western University of Health and Sciences"
+  - family-names: Phan
+    given-names: Katelyn Hoang
+    affiliation: "UCLA School of Dentistry"
+  - family-names: Fulinara
+    given-names: Christian Paul
+    affiliation: "Chicago College of Osteopathic Medicine (CCOM)"
+abstract: "Code and aggregate evaluation results for Random Forest, DTW-only, and DTW retrieval-augmented open-source LLM forecasting of depression and anxiety severity (days 11-20 from days 1-10) on the Flaredown dataset."
+keywords: [Flaredown, dynamic time warping, retrieval-augmented generation, depression, anxiety, forecasting, open-source LLMs]
+license: MIT
+repository-code: "https://github.com/wilsonhyeh/flaredown-dtw-rag"
+version: "1.0.0-publication"
+date-released: "2026-12-17"
+notes: "Article: Forecasting Mental Health Symptom Trajectories: A Retrieval-Augmented Generation Framework Using Open-Source Language Models and Dynamic Time Warping (ConductScience Journal, CC BY 4.0). Source dataset: Flaredown on Kaggle, CC BY-NC-SA 4.0 (not redistributed here)."

@@ -1,0 +1,23 @@
+# NOTICE — source data licence
+
+This repository does **not** redistribute patient-level Flaredown data.
+
+The source dataset is the Flaredown chronic-illness symptom-tracker export
+("Chronic illness: symptoms, treatments and triggers", dataset through the
+end of 2019), publicly available from Kaggle:
+
+https://www.kaggle.com/datasets/flaredown/flaredown-autoimmune-symptom-tracker
+
+That dataset is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Any row-level derived/preprocessed files you regenerate locally from that
+export are adaptations of it and, if redistributed, must be shared under
+CC BY-NC-SA 4.0 with attribution to Flaredown and an indication of changes.
+They must not be relicensed under MIT, CC BY, or CC0.
+
+Aggregate results in `results/` (per-model MAE/RMSE/R², figures, training
+summaries) are the authors' own computed outputs and are not row-level data.
+See `docs/DATA_AVAILABILITY.md` for the exact statement proposed for the
+published article.

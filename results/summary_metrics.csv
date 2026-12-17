@@ -1,0 +1,26 @@
+condition,method,run,model,mae,rmse,r2,n_predictions
+anxiety,DTW-RAG (LLM),openai-gpt-oss-120b-full-run-1,openai/gpt-oss-120b,0.6493791722296396,0.8792349964060843,0.3607094614831243,1498
+anxiety,Random Forest,,,0.6599568911733785,0.8219657389152296,0.4411640240433269,
+anxiety,DTW-RAG (LLM),deepseek-deepseek-v3.2-exp-full-run-1,deepseek/deepseek-v3.2-exp,0.67402,0.921611993556218,0.2978292428793369,1500
+anxiety,DTW-RAG (LLM),microsoft-phi-4-reasoning-plus-full-run-1,microsoft/phi-4-reasoning-plus,0.6777613333333332,0.8958931781561162,0.33647244615797844,1500
+anxiety,DTW-only,dtw-only,openai/gpt-oss-20b,0.6793931924190484,0.8618189009272473,0.3859856344522512,1500
+anxiety,DTW-RAG (LLM),google-gemma-3-27b-it-full-run-1,google/gemma-3-27b-it,0.6830886666666667,0.8841476234204332,0.3537566744230711,1500
+anxiety,DTW-RAG (LLM),google-gemma-3-12b-it-full-run-1,google/gemma-3-12b-it,0.6833800000000001,0.9114365949788645,0.31324880034101377,1500
+anxiety,DTW-RAG (LLM),microsoft-phi-4-full-run-1,microsoft/phi-4,0.6843446893787575,0.9195077100588746,0.3015563274310643,1497
+anxiety,DTW-RAG (LLM),openai-gpt-oss-20b-full-run-1,openai/gpt-oss-20b,0.6930367156208278,0.9017892132015823,0.3281929958152926,1498
+anxiety,DTW-RAG (LLM),qwen-qwen3-32b-full-run-1,qwen/qwen3-32b,0.69631754503002,0.8904798460591299,0.3446556688783994,1499
+anxiety,DTW-RAG (LLM),meta-llama-llama-3.3-70b-instruct-full-run-1,meta-llama/llama-3.3-70b-instruct,0.704168,0.9077980685886775,0.3187209851303837,1500
+anxiety,DTW-RAG (LLM),meta-llama-llama-3.1-8b-instruct-full-run-1,meta-llama/llama-3.1-8b-instruct,0.9502489986648864,1.183909606321891,-0.15894879595794187,1498
+depression,DTW-RAG (LLM),openai-gpt-oss-120b-full-run-1,openai/gpt-oss-120b,0.655704,0.9545282744197087,0.41857530543522536,1500
+depression,DTW-RAG (LLM),deepseek-deepseek-v3.2-full-run-1,deepseek/deepseek-v3.2-exp,0.6764,1.0009342302735647,0.3606672349628359,1500
+depression,DTW-only,dtw-only-103025-0113,openai/gpt-oss-20b,0.6792747808014354,0.9016683967529902,0.4811885230175895,1500
+depression,DTW-RAG (LLM),meta-llama-llama-3.3-70b-instruct-full-run-1,meta-llama/llama-3.3-70b-instruct,0.6929106666666667,0.9388602877957933,0.43750609902179705,1500
+depression,DTW-RAG (LLM),openai-gpt-oss-20b-full-run-1,openai/gpt-oss-20b,0.6933353333333333,0.9464483187158187,0.42837701044795773,1500
+depression,DTW-RAG (LLM),microsoft-phi-4-full-run-1,microsoft/phi-4,0.6946040000000001,0.9638961631489843,0.4071069194756739,1500
+depression,DTW-RAG (LLM),microsoft-phi-4-reasoning-plus-full-run-1,microsoft/phi-4-reasoning-plus,0.69546,0.9645292461437687,0.4063278442895837,1500
+depression,DTW-RAG (LLM),google-gemini-2.5-flash-lite-preview-09-2025-full-run-1,google/gemini-2.5-flash-lite-preview-09-2025,0.6955440587449935,0.9608561248474591,0.41049209690700217,1498
+depression,Random Forest,,,0.6982325884322681,0.8997144331661677,0.4832625108801862,
+depression,DTW-RAG (LLM),qwen-qwen3-235b-a22b-thinking-2507-full-run-1,qwen/qwen3-235b-a22b-thinking-2507,0.7047240915208614,0.9675945601541166,0.4043768360110206,1486
+depression,DTW-RAG (LLM),google-gemma-3-27b-it-full-run-1,google/gemma-3-27b-it,0.7076133333333334,0.995132152028061,0.36805774549795933,1500
+depression,DTW-RAG (LLM),google-gemma-3-12b-it-full-run-1,google/gemma-3-12b-it,0.7413066666666667,1.0639078907499464,0.2776894823820345,1500
+depression,DTW-RAG (LLM),meta-llama-llama-3.1-8b-instruct-full-run-1,meta-llama/llama-3.1-8b-instruct,1.028856,1.2433978392560712,0.013411394232404894,1500
